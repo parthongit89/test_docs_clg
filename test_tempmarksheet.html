@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Academic Mark Sheet - DEEP JUNIOR COLLEGE</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#e2e2e5",
+                        "on-surface": "#1a1c1e",
+                        "on-secondary-container": "#785a1a",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#181c20",
+                        "on-primary-fixed": "#001b3e",
+                        "primary-fixed": "#d7e3ff",
+                        "on-primary-fixed-variant": "#2c4773",
+                        "surface-dim": "#dadadc",
+                        "on-tertiary": "#ffffff",
+                        "outline": "#747780",
+                        "on-secondary-fixed": "#261900",
+                        "tertiary": "#0a0f12",
+                        "secondary-fixed": "#ffdea5",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#e0e3e8",
+                        "on-surface-variant": "#44474f",
+                        "surface-container-low": "#f3f3f6",
+                        "surface": "#f9f9fc",
+                        "background": "#f9f9fc",
+                        "tertiary-container": "#202428",
+                        "secondary-container": "#fed488",
+                        "surface-tint": "#445f8c",
+                        "inverse-on-surface": "#f0f0f3",
+                        "on-tertiary-fixed-variant": "#43474b",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#c3c7cc",
+                        "primary-container": "#00234e",
+                        "on-tertiary-container": "#878b90",
+                        "on-background": "#1a1c1e",
+                        "outline-variant": "#c4c6d0",
+                        "primary": "#000e27",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#adc7fb",
+                        "inverse-surface": "#2f3133",
+                        "on-primary-container": "#728bbc",
+                        "inverse-primary": "#adc7fb",
+                        "surface-container": "#eeeef0",
+                        "surface-bright": "#f9f9fc",
+                        "secondary-fixed-dim": "#e9c176",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-secondary": "#ffffff",
+                        "secondary": "#775a19",
+                        "surface-container-high": "#e8e8ea",
+                        "surface-variant": "#e2e2e5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter-table": "12px",
+                        "margin-page": "48px",
+                        "data-row-height": "32px",
+                        "section-gap": "24px"
+                    },
+                    "fontFamily": {
+                        "data-tabular": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "document-title": ["Inter"],
+                        "body-md": ["Inter"],
+                        "institution-name": ["Inter"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "data-tabular": ["13px", {"lineHeight": "18px", "fontWeight": "500"}],
+                        "headline-sm": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                        "document-title": ["18px", {"lineHeight": "24px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "institution-name": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["10px", {"lineHeight": "12px", "letterSpacing": "0.08em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        @media print {
+            @page {
+                size: A4;
+                margin: 0;
+            }
+            body { 
+                background: white; 
+                padding: 0; 
+            }
+            .no-print { 
+                display: none !important; 
+            }
+            .a4-container { 
+                box-shadow: none !important; 
+                margin: 0 !important; 
+                border: none !important; 
+                width: 210mm !important; 
+                height: 297mm !important; 
+            }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface-container-low font-body-md text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen">
+
+<main class="flex justify-center p-4 md:p-12">
+    <article class="a4-container bg-surface-container-lowest w-full max-w-[210mm] min-h-[297mm] shadow-xl border border-outline-variant relative overflow-hidden flex flex-col">
+        
+        <div class="absolute inset-0 pointer-events-none flex items-center justify-center opacity-[0.03] select-none">
+            <span class="material-symbols-outlined text-[400px]">school</span>
+        </div>
+        
+        <div class="p-[48px] flex-grow flex flex-col relative z-10 justify-between">
+            <div>
+                <header class="grid grid-cols-3 items-center mb-10 border-b-2 border-primary pb-6">
+                    <div class="flex justify-start">
+                        <div class="w-24 h-24 bg-primary rounded-lg flex items-center justify-center text-on-primary">
+                            <span class="material-symbols-outlined text-[48px]">auto_stories</span>
+                        </div>
+                    </div>
+                    <div class="text-center space-y-1">
+                        <h1 class="font-institution-name text-institution-name text-primary uppercase">DEEP JUNIOR COLLEGE</h1>
+                        <p class="font-label-caps text-label-caps text-on-surface-variant">Affiliated to State Board of Higher Secondary Education</p>
+                        <p class="font-body-sm text-body-sm italic">Academic Excellence & Integrity</p>
+                    </div>
+                    <div class="flex justify-end">
+                        <div class="w-24 h-24 border-2 border-secondary-container rounded-full flex items-center justify-center relative">
+                            <span class="font-label-caps text-label-caps text-secondary text-center leading-none">OFFICIAL<br>INSTITUTIONAL<br>SEAL</span>
+                            <div class="absolute inset-0 border border-secondary opacity-20 rounded-full scale-90"></div>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="text-center mb-8">
+                    <h2 class="font-document-title text-document-title text-primary uppercase underline underline-offset-8">Statement of Marks</h2>
+                </div>
+
+                <section class="grid grid-cols-2 gap-6 mb-10 bg-surface-container-low p-6 border border-outline-variant">
+                    <div class="space-y-4">
+                        <div>
+                            <span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">CANDIDATE NAME</span>
+                            <span class="font-body-md font-bold text-on-surface">SAURAV R. KULKARNI</span>
+                        </div>
+                        <div>
+                            <span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">MOTHER'S NAME</span>
+                            <span class="font-body-md font-bold text-on-surface">ANJALI KULKARNI</span>
+                        </div>
+                        <div>
+                            <span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">EXAMINATION</span>
+                            <span class="font-body-md font-bold text-on-surface">HIGHER SECONDARY CERTIFICATE (HSC) - 2024</span>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">SEAT NUMBER</span>
+                            <span class="font-body-md font-bold text-on-surface">M05021</span>
+                        </div>
+                        <div>
+                            <span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">CENTRE CODE</span>
+                            <span class="font-body-md font-bold text-on-surface">4012 - PUNE URBAN</span>
+                        </div>
+                        <div>
+                            <span class="font-label-caps text-label-caps text-on-surface-variant block mb-1">STREAM</span>
+                            <span class="font-body-md font-bold text-on-surface">SCIENCE (ELECTRONICS)</span>
+                        </div>
+                    </div>
+                </section>
+
+                <table class="w-full mb-8 border-collapse">
+                    <thead>
+                        <tr class="bg-primary text-on-primary">
+                            <th class="text-left py-3 px-gutter-table font-label-caps text-label-caps uppercase border border-outline">Subject Name</th>
+                            <th class="text-center py-3 px-gutter-table font-label-caps text-label-caps uppercase border border-outline w-32">Max Marks</th>
+                            <th class="text-center py-3 px-gutter-table font-label-caps text-label-caps uppercase border border-outline w-32">Marks Obtained</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-data-tabular text-data-tabular">
+                        <tr class="bg-surface-container-lowest border border-outline hover:bg-tertiary/5 transition-colors">
+                            <td class="py-3 px-gutter-table border-r border-outline">English (Compulsory)</td>
+                            <td class="text-center py-3 px-gutter-table border-r border-outline">100</td>
+                            <td class="text-center py-3 px-gutter-table font-bold">85</td>
+                        </tr>
+                        <tr class="bg-surface-container-low border border-outline hover:bg-tertiary/5 transition-colors">
+                            <td class="py-3 px-gutter-table border-r border-outline">Physics</td>
+                            <td class="text-center py-3 px-gutter-table border-r border-outline">100</td>
+                            <td class="text-center py-3 px-gutter-table font-bold">85</td>
+                        </tr>
+                        <tr class="bg-surface-container-lowest border border-outline hover:bg-tertiary/5 transition-colors">
+                            <td class="py-3 px-gutter-table border-r border-outline">Chemistry</td>
+                            <td class="text-center py-3 px-gutter-table border-r border-outline">100</td>
+                            <td class="text-center py-3 px-gutter-table font-bold">89</td>
+                        </tr>
+                        <tr class="bg-surface-container-low border border-outline hover:bg-tertiary/5 transition-colors">
+                            <td class="py-3 px-gutter-table border-r border-outline">Mathematics & Statistics</td>
+                            <td class="text-center py-3 px-gutter-table border-r border-outline">100</td>
+                            <td class="text-center py-3 px-gutter-table font-bold">96</td>
+                        </tr>
+                        <tr class="bg-surface-container-lowest border border-outline hover:bg-tertiary/5 transition-colors">
+                            <td class="py-3 px-gutter-table border-r border-outline">Computer Science - I</td>
+                            <td class="text-center py-3 px-gutter-table border-r border-outline">100</td>
+                            <td class="text-center py-3 px-gutter-table font-bold">98</td>
+                        </tr>
+                        <tr class="bg-surface-container-low border border-outline hover:bg-tertiary/5 transition-colors">
+                            <td class="py-3 px-gutter-table border-r border-outline">Computer Science - II</td>
+                            <td class="text-center py-3 px-gutter-table border-r border-outline">100</td>
+                            <td class="text-center py-3 px-gutter-table font-bold">96</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="mb-10">
+                    <h3 class="font-label-caps text-label-caps text-primary mb-3 border-b border-primary w-fit pr-4">Graded Subjects</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex justify-between items-center bg-surface-container-low border border-outline-variant p-3">
+                            <span class="font-body-md">Physical Education</span>
+                            <span class="font-data-tabular font-bold text-on-secondary-container bg-secondary-container px-3 py-1 border border-secondary">Grade A</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-surface-container-low border border-outline-variant p-3">
+                            <span class="font-body-md">Water Security</span>
+                            <span class="font-data-tabular font-bold text-on-secondary-container bg-secondary-container px-3 py-1 border border-secondary">Grade A</span>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="border-2 border-primary p-6 mb-8 grid grid-cols-3 gap-8">
+                    <div class="flex flex-col items-center justify-center border-r border-outline-variant">
+                        <span class="font-label-caps text-label-caps text-on-surface-variant mb-1">TOTAL MARKS</span>
+                        <span class="font-institution-name text-institution-name text-primary">549 / 600</span>
+                    </div>
+                    <div class="flex flex-col items-center justify-center border-r border-outline-variant">
+                        <span class="font-label-caps text-label-caps text-on-surface-variant mb-1">PERCENTAGE</span>
+                        <span class="font-institution-name text-institution-name text-primary">91.50%</span>
+                    </div>
+                    <div class="flex flex-col items-center justify-center">
+                        <span class="font-label-caps text-label-caps text-on-surface-variant mb-1">FINAL RESULT</span>
+                        <div class="text-center">
+                            <span class="font-bold text-primary block leading-tight">PASS</span>
+                            <span class="font-label-caps text-[12px] text-secondary font-extrabold tracking-widest">DISTINCTION</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div>
+                <footer class="mt-8 flex justify-between items-end">
+                    <div class="text-left space-y-8">
+                        <div class="space-y-1">
+                            <p class="font-body-sm text-body-sm">Place: Pune</p>
+                            <p class="font-body-sm text-body-sm">Date: 25th May 2024</p>
+                        </div>
+                        <div class="pt-2 border-t border-on-surface w-48">
+                            <p class="font-label-caps text-label-caps">Registrar of Exams</p>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <div class="mb-2 italic text-on-surface-variant opacity-60 font-body-sm">Deep Junior College</div>
+                        <div class="pt-2 border-t border-on-surface w-64">
+                            <p class="font-label-caps text-label-caps">Authorized Signatory / Principal</p>
+                        </div>
+                    </div>
+                </footer>
+
+                <aside class="mt-8 pt-4 border-t border-outline-variant">
+                    <table class="w-full text-[9px] leading-tight text-on-surface-variant font-data-tabular">
+                        <tbody>
+                            <tr>
+                                <td class="pr-4 border-r border-outline-variant w-1/2">
+                                    <span class="font-bold">GRADE SCALE:</span> Distinction: 75% & above | First Class: 60% - 74% | Second Class: 45% - 59% | Pass: 35% - 44%
+                                </td>
+                                <td class="pl-4 w-1/2">
+                                    <span class="font-bold">DISCLAIMER:</span> This is an electronically generated mark sheet. Any alteration makes this document null and void. Verification can be done at the college portal.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </aside>
+            </div>
+        </div>
+    </article>
+</main>
+
+<div class="fixed bottom-8 right-8 no-print">
+    <button onclick="window.print()" class="flex items-center gap-2 bg-primary text-on-primary font-medium px-5 py-3 rounded-full shadow-lg hover:opacity-90 transition-opacity active:scale-95">
+        <span class="material-symbols-outlined">print</span>
+        <span>Print Mark Sheet</span>
+    </button>
+</div>
+
+</body>
+</html>
